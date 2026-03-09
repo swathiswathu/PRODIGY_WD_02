@@ -1,0 +1,41 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+#display{
+font-size:40px;
+margin:20px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+border:none;
+background:#333;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:red;
+}
+
+#laps{
+margin-top:20px;
+list-style:none;
+padding:0;
+}
